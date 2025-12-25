@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Demoblaze Automation Test Suite">
+
+    <listeners>
+        <listener class-name="com.praktikum.database.otomation.utils.TestListener"/>
+    </listeners>
+
+    <test name="Product Automation Test">
+        <classes>
+            <class name="com.praktikum.database.otomation.tests.ProductNavigationTest"/>
+        </classes>
+    </test>
+
+</suite>
